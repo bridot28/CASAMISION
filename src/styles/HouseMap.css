@@ -1,0 +1,46 @@
+/* --- EN TU ARCHIVO HouseMap.css --- */
+
+/* Reemplaza o actualiza este bloque completo */
+.room-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: inherit;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+    
+    /* === CAMBIO 1: ACHICAR EL ACOLCHADO (PADDING) === */
+    padding: 15px;            /* Reducido de 30px o automático a solo 15px. Esto hace la tarjeta más chica */
+    
+    background-color: #03095d;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.room-option:hover {
+    border-color: #5bc0de;
+    background-color: #eaf6fa;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Reemplaza o actualiza este bloque completo */
+.room-icon {
+    width: 100%;
+    
+    /* === CAMBIO 2: ACHICAR LA ALTURA DE LA IMAGEN SIGNIFICATIVAMENTE === */
+    height: 250px;         /* ¡ESTE ES EL CAMBIO MÁS IMPORTANTE! He limitado la altura a solo 120px */
+    
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;   /* Un poco menos de espacio abajo */
+}
+
+/* Reemplaza o actualiza este bloque completo (opcional, para achicar el texto) */
+.room-title {
+    margin: 0;
+    font-size: 1.3rem;      /* Antes 1.6rem. Texto un poco más delicado */
+    font-weight: 600;
+}

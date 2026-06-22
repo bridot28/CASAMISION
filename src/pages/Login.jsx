@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import "../styles/Login.css";
+import imgLogo from "../assets/backgrounds/logo2.png";
 
 function Login() {
   return (
@@ -9,13 +10,7 @@ function Login() {
 
       <div className="login-panel">
 
-        <h1 className="game-title">
-          SMARTHOME
-        </h1>
-
-        <h2 className="game-subtitle">
-          GALAXY
-        </h2>
+        <img src={imgLogo} alt="Logo del juego" className="login-logo" />
 
         <br></br>
         <p>

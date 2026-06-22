@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import imgSala from '../assets/rooms/Salanueva.png';
 
 function RoomMission() {
   return (
@@ -6,9 +7,16 @@ function RoomMission() {
 
       <h1>Sala Inteligente</h1>
 
-      <img
-        src="https://via.placeholder.com/600x300"
-        className="img-fluid"
+      {/* Aquí configuramos el tamaño directamente con 'style' */}
+      <img 
+        src={imgSala} 
+        alt="Vista de la sala inteligente" 
+        style={{
+          width: "700px",       /* Cambia este número para el ancho */
+          height: "425px",      /* Cambia este número para el alto */
+          objectFit: "cover",   /* Evita que se deforme */
+          borderRadius: "15px"  /* Opcional: bordes redondeados */
+        }}
       />
 
       <br />

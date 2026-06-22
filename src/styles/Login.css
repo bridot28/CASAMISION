@@ -13,6 +13,26 @@
     #020617);
 }
 
+.login-logo {
+  display: block;      /* Importante para poder centrar */
+  margin-left: auto;   /* Centra horizontalmente */
+  margin-right: auto;  /* Centra horizontalmente */
+  
+  width: 510px;        /* ¡ESTE ES EL TAMAÑO! Cámbialo si quieres más chico (ej. 100px) */
+  height: 150px;       /* Mantén ancho y alto igual si la imagen es redonda/cuadrada */
+  object-fit: contain; /* Esto asegura que el logo no se estire feo */
+  
+  margin-top: 30px;    /* Da espacio con el borde superior de la pantalla */
+  margin-bottom: 20px; /* Da espacio con el texto de bienvenida abajo */
+}
+
+/* 2. OPCIONAL: Asegurar que el contenedor también esté centrado */
+.login-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Esto ayuda a centrar todo el contenido dentro del panel */
+    /* ... tus otros estilos existentes ... */
+}
 .login-panel{
 
     width:580px;

@@ -7,8 +7,16 @@
   cursor:pointer;
   border-radius:20px;
   background:rgba(255,255,255,.05);
-  border:2px solid #00e5ff;
+  border:2px solid #00d5ff;
   transition:.3s;
+}
+
+.avatar-img {
+    width: 500px;        /* Aumenta o disminuye este número para el ancho */
+    height: 150px;       /* Pon el mismo número aquí para mantenerlo cuadrado */
+    object-fit: contain; /* Esto evita que se deformen o se estiren */
+    margin: 0 auto;      /* Centra la imagen dentro de su tarjeta */
+    display: block;
 }
 
 .avatar-card:hover{

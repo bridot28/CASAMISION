@@ -1,6 +1,7 @@
-.planet-bg{
-  min-height:100vh;
-  background: radial-gradient(circle,#0f172a,#020617);
+.planet-bg {
+    background-image: url('../assets/backgrounds/fondogalaxia.png');
+    background-size: cover;      
+    background-position: center; 
 }
 
 .solar-system{
@@ -11,8 +12,8 @@
 .planet{
   position:absolute; /* FALTABA ESTO */
 
-  width:180px;
-  height:180px;
+  width:120px;
+  height:120px;
 
   border-radius:50%;
 
@@ -75,3 +76,20 @@
   text-align:center;
 }
 
+/* --- AÑADE ESTO AL FINAL DE TU ARCHIVO PlanetMap.css --- */
+
+/* Estilo para las nuevas imágenes dentro de los planetas */
+.planet .planet-icon {
+    width: 350px;         /* Un tamaño pequeño que quepa bien dentro del círculo de 60px */
+    height: 350px;        /* Mismo tamaño para que sea cuadrada */
+    object-fit: contain; /* Esto asegura que la foto no se estire ni se squishee */
+    margin-bottom: 5px;  /* Da un pequeño espacio entre la foto y el texto "SmartHome" de abajo */
+}
+
+/* Opcional: A veces, al poner imágenes, hay que ajustar un poco la <p> de texto */
+.planet p {
+    margin: 0;           /* Quita márgenes extra del texto para que quepa todo */
+    line-height: 1.2;    /* Ajusta la altura de línea del texto */
+    color: white;        /* Asegura que el texto siga siendo blanco */
+}
+/* -------------------------------------------------------- */

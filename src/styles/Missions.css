@@ -1,0 +1,19 @@
+/* --- ESTILO PARA ACHICAR LA IMAGEN Y CENTRARLA --- */
+
+.img-sala-dashboard {
+  /* He bajado el ancho de 1920px a solo 400px */
+  width: 400px;          
+  
+  /* He bajado el alto de 1080px a 225px (manteniendo proporción 16:9) */
+  height: 225px;         
+
+  /* Mantenemos el centrado perfecto */
+  display: block;        
+  margin: 0 auto 20px;   /* '0 auto' centra horizontalmente, '20px' da espacio abajo */
+  
+  /* Mantenemos que no se deforme */
+  object-fit: cover;     
+  
+  /* Opcional: bordes redondeados */
+  border-radius: 15px;   
+}

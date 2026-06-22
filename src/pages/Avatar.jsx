@@ -1,5 +1,8 @@
 import { Link } from "react-router-dom";
 import "../styles/Avatar.css";
+import imghombre from "../assets/personajes/hombre.png";
+import imgmujer from "../assets/personajes/mujer.png";
+import imgavatar from "../assets/backgrounds/Mascota.png";
 
 function Avatar() {
   return (
@@ -14,7 +17,7 @@ function Avatar() {
         <div className="col-md-4">
 
           <div className="avatar-card">
-            👨‍🚀
+            <img src={imgmujer} alt="mujer" className="avatar-img" />
           </div>
 
         </div>
@@ -22,7 +25,7 @@ function Avatar() {
         <div className="col-md-4">
 
           <div className="avatar-card">
-            👩‍🚀
+            <img src={imghombre} alt="Primera mascota" className="avatar-img" />
           </div>
 
         </div>
@@ -30,7 +33,7 @@ function Avatar() {
         <div className="col-md-4">
 
           <div className="avatar-card">
-            🤖
+            <img src={imgavatar} alt="Primera mascota" className="avatar-img" />
           </div>
 
         </div>
