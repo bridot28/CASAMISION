@@ -1,0 +1,77 @@
+.planet-bg{
+  min-height:100vh;
+  background: radial-gradient(circle,#0f172a,#020617);
+}
+
+.solar-system{
+  position:relative;
+  height:80vh;
+}
+
+.planet{
+  position:absolute; /* FALTABA ESTO */
+
+  width:180px;
+  height:180px;
+
+  border-radius:50%;
+
+  display:flex;
+  flex-direction:column;
+
+  justify-content:center;
+  align-items:center;
+
+  font-size:3rem;
+
+  cursor:pointer;
+
+  transition:.4s;
+
+  color:white;
+  text-decoration:none;
+
+  background:
+  radial-gradient(circle,#00e5ff,#1e3a8a);
+}
+
+.planet:hover{
+  transform:translate(-50%,-50%) scale(1.15);
+  box-shadow:0 0 40px #00e5ff;
+}
+.home-planet{
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  z-index:10;
+}
+
+.p1{
+  top:15%;
+  left:10%;
+}
+
+.p2{
+  top:15%;
+  right:10%;
+}
+
+.p3{
+  bottom:10%;
+  left:15%;
+}
+
+.p4{
+  bottom:10%;
+  right:15%;
+}
+.p5{
+  bottom:10%;
+  left:15%;
+}
+.planet p{
+  font-size:1rem;
+  margin-top:10px;
+  text-align:center;
+}
+

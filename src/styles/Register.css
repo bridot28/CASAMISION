@@ -1,0 +1,34 @@
+.background{
+   background:
+    radial-gradient(
+    circle,
+    #1e3a8a,
+    #020617);
+};
+.register-panel{
+    background:
+    rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    1px solid #00e5ff;
+}
+.btn-primary:hover{
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+.card{
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}

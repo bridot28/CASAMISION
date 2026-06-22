@@ -1,0 +1,45 @@
+body{
+  background-image: url("../assets/backgrounds/space.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+  color: white;
+}
+.glass-card{
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(0,229,255,.4);
+
+    border-radius: 25px;
+
+    box-shadow:
+    0 0 20px rgba(0,229,255,.3);
+
+    padding: 30px;
+}
+.btn-space{
+    background: linear-gradient(
+    90deg,
+    #00e5ff,
+    #7c3aed);
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:12px 30px;
+
+    font-weight:bold;
+}
+
+/*COLORES ESPACIALES*/
+/*--cyan:#00e5ff;
+--purple:#7c3aed;
+--dark:#020617;
+--blue:#1e3a8a;*/

@@ -1,0 +1,17 @@
+.avatar-card{
+  height:220px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:6rem;
+  cursor:pointer;
+  border-radius:20px;
+  background:rgba(255,255,255,.05);
+  border:2px solid #00e5ff;
+  transition:.3s;
+}
+
+.avatar-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px #00e5ff;
+}
